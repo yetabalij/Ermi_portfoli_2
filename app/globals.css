@@ -143,6 +143,14 @@
   background-size: 48px 48px;
 }
 
+.skill-map-stage {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(99, 135, 242, 0.12),
+    transparent 68%
+  );
+}
+
 @page {
   margin: 14mm;
 }

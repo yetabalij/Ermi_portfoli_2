@@ -1,5 +1,6 @@
 import { Reveal } from "@/components/reveal";
 import { SectionHeader } from "@/components/section-header";
+import { SkillExplorer } from "@/components/skill-explorer";
 import { SkillGroup } from "@/components/skill-group";
 import { buildPageMetadata } from "@/lib/seo";
 import { skillGroups } from "@/data/skills";
@@ -7,7 +8,7 @@ import { skillGroups } from "@/data/skills";
 export const metadata = buildPageMetadata({
   title: "Skills",
   description:
-    "Grouped capability map spanning Data & AI (Power BI, Metabase, lakehouse design, RAG), Enterprise Architecture (TOGAF, ESB, API Gateway), Security, Software Engineering, and Tools.",
+    "Explore an interactive 3D map connecting Data & AI, Enterprise Architecture, Security, and Software Engineering capabilities to roles, projects, and publications.",
   path: "/skills",
 });
 
@@ -18,20 +19,29 @@ export default function SkillsPage() {
         <SectionHeader
           as="h1"
           eyebrow="Capabilities"
-          title="Grouped Capability Map"
-          description="Technical and architectural skills accumulated over 11 years across Data & AI, Enterprise Architecture, Security Auditing, Software Engineering, and platform tooling."
+          title="Skills connected to real work"
+          description="Explore capability clusters and trace them to the projects, roles, and publications that put them into practice."
           actionHref="/experience"
           actionLabel="See applied in roles"
         />
       </Reveal>
 
-      <div className="space-y-6">
-        {skillGroups.map((group, idx) => (
-          <Reveal key={group.id} delay={idx * 0.04}>
-            <SkillGroup group={group} />
-          </Reveal>
-        ))}
-      </div>
+      <SkillExplorer />
+
+      <section id="capability-library" className="space-y-6 scroll-mt-24">
+        <SectionHeader
+          eyebrow="Full Capability Library"
+          title="Detailed skills"
+          description="Browse the complete set of technical, architectural, and platform capabilities."
+        />
+        <div className="space-y-6">
+          {skillGroups.map((group, idx) => (
+            <Reveal key={group.id} delay={idx * 0.04}>
+              <SkillGroup group={group} />
+            </Reveal>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }
