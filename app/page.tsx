@@ -125,7 +125,7 @@ export default function HomePage() {
               </Link>
             </div>
 
-            <ol className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+            <ol className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5">
               {profile.careerArc.map((step, index) => {
                 const isLast = index === profile.careerArc.length - 1;
                 return (
@@ -142,7 +142,7 @@ export default function HomePage() {
                         0{index + 1} · {step.period}
                       </span>
                       <span
-                        className={`mt-1 text-xs sm:text-sm font-semibold leading-snug ${
+                        className={`mt-1 text-xs sm:text-sm lg:text-xs xl:text-sm font-semibold leading-snug ${
                           isLast ? "text-[#f2d230]" : "text-white"
                         }`}
                       >
