@@ -3,8 +3,8 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* Dark theme matching ermiastsegu.netlify.app */
-/* Colors: #f2d230 (gold), #6387f2 (blue), #4a4d5c (gray), #ffffff (white), #1c203a (card), #0e1126 (bg) */
+/* Portfolio Design Tokens — Extended from existing ermiastsegu.netlify.app palette */
+/* Core palette: #0e1126 (bg), #1c203a (card), #f2d230 (gold), #6387f2 (blue), #4a4d5c (border), #ffffff (white) */
 :root {
   --background: #0e1126;
   --foreground: #ffffff;
@@ -17,20 +17,31 @@
   --secondary: #6387f2;
   --secondary-foreground: #ffffff;
   --muted: #1c203a;
-  --muted-foreground: #a0a3b1;
+  --muted-foreground: #a8acc0;
   --accent: #6387f2;
   --accent-foreground: #ffffff;
   --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.577 0.245 27.325);
+  --destructive-foreground: #ffffff;
   --border: #4a4d5c;
   --input: #1c203a;
   --ring: #f2d230;
+
+  /* Extended surface, tint, and border tokens */
+  --surface-subtle: #141832;
+  --surface-elevated: #232849;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-accent-blue: rgba(99, 135, 242, 0.38);
+  --border-accent-gold: rgba(242, 210, 48, 0.38);
+  --tint-blue: rgba(99, 135, 242, 0.14);
+  --tint-gold: rgba(242, 210, 48, 0.12);
+
   --chart-1: #f2d230;
   --chart-2: #6387f2;
   --chart-3: #4a4d5c;
   --chart-4: #ffffff;
   --chart-5: #1c203a;
-  --radius: 0.5rem;
+  --radius: 0.75rem;
+
   --sidebar: #1c203a;
   --sidebar-foreground: #ffffff;
   --sidebar-primary: #f2d230;
@@ -53,32 +64,20 @@
   --secondary: #6387f2;
   --secondary-foreground: #ffffff;
   --muted: #1c203a;
-  --muted-foreground: #a0a3b1;
+  --muted-foreground: #a8acc0;
   --accent: #6387f2;
   --accent-foreground: #ffffff;
   --destructive: oklch(0.396 0.141 25.723);
-  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --destructive-foreground: #ffffff;
   --border: #4a4d5c;
   --input: #1c203a;
   --ring: #f2d230;
-  --chart-1: #f2d230;
-  --chart-2: #6387f2;
-  --chart-3: #4a4d5c;
-  --chart-4: #ffffff;
-  --chart-5: #1c203a;
-  --sidebar: #1c203a;
-  --sidebar-foreground: #ffffff;
-  --sidebar-primary: #f2d230;
-  --sidebar-primary-foreground: #0e1126;
-  --sidebar-accent: #6387f2;
-  --sidebar-accent-foreground: #ffffff;
-  --sidebar-border: #4a4d5c;
-  --sidebar-ring: #f2d230;
 }
 
 @theme inline {
-  --font-sans: 'Geist', 'Geist Fallback';
-  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --font-sans: var(--font-geist-sans), 'Geist', system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), 'Geist Mono', monospace;
+  --font-serif: var(--font-newsreader), Georgia, serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -98,6 +97,13 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-accent-blue: var(--border-accent-blue);
+  --color-border-accent-gold: var(--border-accent-gold);
+  --color-tint-blue: var(--tint-blue);
+  --color-tint-gold: var(--tint-gold);
   --color-chart-1: var(--chart-1);
   --color-chart-2: var(--chart-2);
   --color-chart-3: var(--chart-3);
@@ -107,22 +113,39 @@
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
-  --color-sidebar: var(--sidebar);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-ring: var(--sidebar-ring);
 }
 
 @layer base {
   * {
-    @apply border-border outline-ring/50;
+    @apply border-border outline-ring/60;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground selection:bg-[#f2d230]/25 selection:text-white;
+  }
+}
+
+/* Subtle architectural grid texture for hero and bento backdrops */
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(99, 135, 242, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(99, 135, 242, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0e1126 !important;
   }
 }
