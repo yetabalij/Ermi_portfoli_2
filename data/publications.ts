@@ -54,16 +54,16 @@ export const publications: PublicationItem[] = [
   {
     id: "springer-chapter",
     type: "Academic Chapter",
-    title: "Generative AI Academic Book Chapter",
+    title: "Ensemble-Based Machine Learning Academic Book Chapter",
     publisher: "Springer Nature",
     year: "2025",
-    role: "Contributing Author",
+    role: "Lead Author",
     identifier: "DOI 10.1007/978-3-032-04056-5_10",
     description:
-      "Peer-reviewed academic chapter contribution published by Springer Nature, examining applied Generative AI concepts, system perspectives, and emerging industry applications.",
+      "Lead-authored, peer-reviewed academic book chapter on ensemble-based machine learning, published by Springer Nature.",
     highlights: [
-      "Peer-reviewed academic publication indexed with Springer Nature.",
-      "Bridges theoretical AI models with practical real-world system adoption.",
+      "Academic book chapter published by Springer Nature.",
+      "Focuses on ensemble-based machine learning.",
     ],
     link: "https://link.springer.com/chapter/10.1007/978-3-032-04056-5_10",
     linkLabel: "View on Springer",

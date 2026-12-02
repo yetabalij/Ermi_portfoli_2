@@ -8,7 +8,7 @@ import { experiences } from "@/data/experience";
 export const metadata = buildPageMetadata({
   title: "Experience",
   description:
-    "Interactive 11-year career timeline from System Developer and Application Developer to Security Auditor, Enterprise Architect & QA, API/Integration, and Principal Data Analytics & AI Officer.",
+    "Interactive 11-year career timeline from System Developer and Application Developer to Security Auditor, Enterprise Architect & QA, and Principal Data Analytics & AI Officer.",
   path: "/experience",
 });
 
@@ -20,7 +20,7 @@ export default function ExperiencePage() {
           as="h1"
           eyebrow="Experience · 2015 – Present"
           title="11-Year Career Timeline"
-          description="Filter by career stage to trace the progression from C/C++ GIS systems and full-stack engineering to security auditing, enterprise architecture, API integration, and Data Analytics & AI."
+          description="Filter by career stage to trace the progression from C/C++ GIS systems and full-stack engineering to security auditing, enterprise architecture, and Data Analytics & AI."
           actionHref="/cv"
           actionLabel="View formatted CV"
         />

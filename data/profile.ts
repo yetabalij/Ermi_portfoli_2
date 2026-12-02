@@ -47,7 +47,6 @@ export const profile = {
     { label: "Application Developer", period: "2018–2021", stageId: "application-developer" },
     { label: "Security Auditor", period: "2021–2023", stageId: "security-auditor" },
     { label: "Enterprise Architect & QA", period: "2023–2026", stageId: "enterprise-architect" },
-    { label: "API / Integration", period: "2026", stageId: "api-integration" },
     { label: "Data Analytics & AI", period: "Current", stageId: "data-ai" },
   ] satisfies CareerArcStep[],
   statCounters: [
@@ -90,7 +89,7 @@ export const profile = {
     extendedBio: [
       "My career began in systems engineering at the Information Network Security Administrator (INSA), building core GIS platform libraries and SDKs in C and C++, before moving into full-stack application development across modern JavaScript and enterprise .NET/SQL stacks.",
       "Transitioning into Network & System Security Evaluation and Auditing sharpened my focus on risk, governance, and compliance—including authoring a book on security policies and conducting SWIFT Customer Security Controls Framework assessments for Ethiopian banks.",
-      "At Bunna Bank S.C., I spent three years establishing enterprise architecture and QA practices—leading ESB, API management, and API gateway initiatives—before stepping into Principal API/Integration and now Principal Data Analytics & AI leadership, driving financial data lakehouse architecture, BI dashboards in Power BI and Metabase, and Retrieval-Augmented Generation (RAG) systems.",
+      "At Bunna Bank S.C., I spent three years establishing enterprise architecture and QA practices—leading ESB, API management, and API gateway initiatives. I now lead Data Analytics & AI, driving financial data lakehouse architecture, BI dashboards in Power BI and Metabase, and Retrieval-Augmented Generation (RAG) systems.",
     ],
     howIWork: [
       {

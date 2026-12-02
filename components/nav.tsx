@@ -37,7 +37,7 @@ export function Nav() {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-[#0e1126]/85 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-[#0e1126]/85 backdrop-blur-md print:hidden">
       <nav
         aria-label="Primary Navigation"
         className="mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8 h-16"
@@ -53,7 +53,7 @@ export function Nav() {
         </Link>
 
         {/* Desktop Nav */}
-        <ul className="hidden lg:flex items-center gap-1">
+        <ul className="hidden xl:flex items-center gap-1">
           {navItems.map((item) => {
             const active = isActive(item.href);
             return (
@@ -75,7 +75,7 @@ export function Nav() {
           })}
         </ul>
 
-        <div className="hidden lg:flex items-center gap-2">
+        <div className="hidden xl:flex items-center gap-2">
           <a
             href={profile.cvDownloadUrl}
             download
@@ -87,7 +87,7 @@ export function Nav() {
         </div>
 
         {/* Mobile Drawer */}
-        <div className="lg:hidden flex items-center gap-2">
+        <div className="xl:hidden flex items-center gap-2">
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger asChild>
               <Button

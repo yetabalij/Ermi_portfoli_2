@@ -42,7 +42,7 @@ export default function CvPage() {
       </Reveal>
 
       <Reveal delay={0.04}>
-        <article className="rounded-3xl border border-white/10 bg-[#1c203a]/75 p-6 sm:p-10 space-y-8 print:border-none print:bg-white print:text-[#0e1126] print:p-0">
+        <article className="print-cv rounded-3xl border border-white/10 bg-[#1c203a]/75 p-6 sm:p-10 space-y-8 print:border-none print:bg-white print:text-[#0e1126] print:p-0">
           {/* Header */}
           <header className="border-b border-white/10 pb-6 space-y-3 print:border-gray-300">
             <h2 className="text-2xl sm:text-3xl font-bold text-white print:text-[#0e1126]">

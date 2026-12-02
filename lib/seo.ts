@@ -16,7 +16,7 @@ export function buildPageMetadata({
   const url = `${profile.siteUrl}${path === "/" ? "" : path}`;
 
   return {
-    title: fullTitle,
+    title: { absolute: fullTitle },
     description,
     alternates: {
       canonical: url,

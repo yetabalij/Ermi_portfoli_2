@@ -53,12 +53,12 @@ export default function AboutPage() {
           </div>
 
           <aside className="rounded-2xl border border-white/10 bg-[#1c203a]/70 p-6 space-y-5">
-            <div className="relative h-56 w-full rounded-xl overflow-hidden border border-white/10 bg-white">
+            <div className="relative mx-auto aspect-[4/3] w-full max-w-sm rounded-xl overflow-hidden border border-white/10 bg-white">
               <Image
                 src={profile.profileImage}
                 alt={profile.name}
                 fill
-                className="object-cover object-center scale-x-[-1]"
+                className="object-cover object-top scale-x-[-1]"
               />
             </div>
 

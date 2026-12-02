@@ -8,7 +8,7 @@ import { publications } from "@/data/publications";
 export const metadata = buildPageMetadata({
   title: "Publications",
   description:
-    "Books on Generative AI Essentials and Information Security Policies, a Springer Nature academic book chapter, and MSc thesis on ensemble-based DDoS detection in SDN.",
+    "Books on Generative AI Essentials and Information Security Policies, a lead-authored Springer Nature academic book chapter on ensemble-based machine learning, and an MSc thesis on ensemble-based DDoS detection in SDN.",
   path: "/publications",
 });
 
@@ -19,8 +19,8 @@ export default function PublicationsPage() {
         <SectionHeader
           as="h1"
           eyebrow="Publications & Research"
-          title="Books, Academic Chapter & MSc Thesis"
-          description="Published books on Generative AI and Information Security governance, peer-reviewed academic writing with Springer Nature, and graduate research at Addis Ababa University."
+          title="Books, Machine Learning Chapter & MSc Thesis"
+          description="Published books on Generative AI and Information Security governance, a lead-authored Springer Nature chapter on ensemble-based machine learning, and graduate research at Addis Ababa University."
         />
       </Reveal>
 

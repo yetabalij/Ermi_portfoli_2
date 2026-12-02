@@ -143,9 +143,43 @@
   background-size: 48px 48px;
 }
 
+@page {
+  margin: 14mm;
+}
+
 @media print {
+  html,
   body {
     background: #ffffff !important;
-    color: #0e1126 !important;
+    color: #111827 !important;
+  }
+
+  body {
+    display: block;
+    min-height: 0;
+  }
+
+  .motion-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .print-cv {
+    color: #111827 !important;
+    background: #ffffff !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .print-cv :is(h2, h3, h4, p, li, span) {
+    color: #1f2937 !important;
+  }
+
+  .print-cv :is(h2, h3, h4) {
+    break-after: avoid;
+  }
+
+  .print-cv li {
+    break-inside: avoid;
   }
 }

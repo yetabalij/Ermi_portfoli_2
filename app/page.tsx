@@ -3,7 +3,6 @@ import Link from "next/link";
 import {
   ArrowRight,
   BookOpen,
-  Briefcase,
   Database,
   FileDown,
   GraduationCap,
@@ -45,7 +44,7 @@ export default function HomePage() {
 
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative z-10">
           <div className="grid gap-10 lg:grid-cols-[1.25fr_0.75fr] items-center">
-            <div className="order-2 lg:order-1 space-y-6">
+            <div className="order-1 space-y-6">
               <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-[#f2d230]/35 bg-[#f2d230]/10 px-3.5 py-1.5 text-xs font-medium text-[#f2d230]">
                 <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>{profile.role} · {profile.organization}</span>
@@ -65,17 +64,10 @@ export default function HomePage() {
 
               <div className="flex flex-wrap gap-3 pt-1">
                 <Link
-                  href="/experience"
+                  href="/projects"
                   className="inline-flex items-center gap-2 rounded-xl bg-[#f2d230] hover:bg-[#e5c524] text-[#0e1126] px-5 py-2.5 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                 >
-                  <Briefcase className="h-4 w-4" aria-hidden="true" />
-                  Explore 11-Year Arc
-                </Link>
-                <Link
-                  href="/projects"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#6387f2] hover:bg-[#5070d0] text-white px-5 py-2.5 text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-                >
-                  View Projects
+                  Explore Projects
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
                 <a
@@ -90,17 +82,17 @@ export default function HomePage() {
             </div>
 
             {/* Profile Portrait */}
-            <div className="order-1 lg:order-2 flex justify-center lg:justify-end">
+            <div className="order-2 flex justify-center lg:justify-end">
               <div className="relative">
                 <div
-                  className="absolute -inset-4 rounded-full border border-dashed border-[#6387f2]/40"
+                  className="absolute -inset-3 rounded-full border border-[#6387f2]/25"
                   aria-hidden="true"
                 />
                 <div
-                  className="absolute inset-0 rounded-full bg-[#6387f2]/20 blur-2xl scale-105"
+                  className="absolute inset-0 rounded-full bg-[#6387f2]/15 blur-2xl scale-105"
                   aria-hidden="true"
                 />
-                <div className="relative h-52 w-52 sm:h-64 sm:w-64 lg:h-72 lg:w-72 rounded-full overflow-hidden border-4 border-[#6387f2] shadow-2xl shadow-[#6387f2]/20 bg-white">
+                <div className="relative h-52 w-52 sm:h-64 sm:w-64 lg:h-72 lg:w-72 rounded-full overflow-hidden border border-white/15 shadow-xl shadow-[#6387f2]/15 bg-white">
                   <Image
                     src={profile.profileImage}
                     alt={`${profile.name} — ${profile.role}`}
@@ -295,8 +287,8 @@ export default function HomePage() {
           <Reveal>
             <SectionHeader
               eyebrow="Writing & Research"
-              title="Books, Springer Chapter & MSc Thesis"
-              description="Published work spanning Generative AI, information security governance, and SDN security research."
+              title="Books, Machine Learning Chapter & MSc Thesis"
+              description="Published work spanning Generative AI, information security governance, ensemble-based machine learning, and SDN security research."
               actionHref="/publications"
               actionLabel="All publications"
             />

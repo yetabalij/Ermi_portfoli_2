@@ -3,7 +3,6 @@ export type CareerStage =
   | "Application Developer"
   | "Security Auditor"
   | "Enterprise Architect & QA"
-  | "API & Integration"
   | "Data Analytics & AI";
 
 export interface ExperienceItem {
@@ -22,7 +21,6 @@ export interface ExperienceItem {
 
 export const careerStages: CareerStage[] = [
   "Data Analytics & AI",
-  "API & Integration",
   "Enterprise Architect & QA",
   "Security Auditor",
   "Application Developer",
@@ -61,23 +59,6 @@ export const experiences: ExperienceItem[] = [
     ],
     confidentialityNote:
       "Detailed banking implementations, schemas, and internal architectures reside in private enterprise repositories.",
-  },
-  {
-    id: "bunna-api-integration",
-    stage: "API & Integration",
-    title: "Principal API / Integration Developer",
-    organization: "Bunna Bank S.C.",
-    period: "May 2026 – Jun 2026",
-    location: "Addis Ababa, Ethiopia",
-    summary:
-      "Directed API integration engineering and service interoperability across digital channels and core banking platforms.",
-    bullets: [
-      "Led API design and service integration patterns connecting digital banking channels with internal core and partner systems.",
-      "Established integration reliability, contract governance, and gateway orchestration practices across enterprise services.",
-    ],
-    tags: ["API Integration", "ESB", "API Gateway", "System Interoperability"],
-    confidentialityNote:
-      "Detailed banking implementations and internal architectures reside in private enterprise repositories.",
   },
   {
     id: "bunna-ea-qa",
